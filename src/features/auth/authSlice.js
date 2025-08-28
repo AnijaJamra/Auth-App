@@ -10,7 +10,7 @@ const authSlice = createSlice({
         user: userExist || null,
         isLoading : false,
         isSuccess : false,
-        isError : true,
+        isError : false,
         message : "error message "
 
     },
