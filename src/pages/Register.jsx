@@ -62,7 +62,7 @@ function Register() {
   if(isLoading){
   return (
   <div className='min-h-screen p-16 flex justify-center  items-center'>
-    <img className='rounded-full h-40 w-40' src='https://i.pinimg.com/originals/f9/5d/76/f95d769500148e2c3698612456cf3e49.gif' alt="" />
+    <img className='rounded-full h-40 w-40' src='https://i.imgur.com/mCYOIO1.gif' alt="" />
   </div>
   )
 }
